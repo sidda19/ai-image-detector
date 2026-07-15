@@ -254,13 +254,3 @@ Possible extensions for this project include:
 - Proper data augmentation and learning rate scheduling helped improve generalization.
 
 ---
-
-## Future Improvements
-
-Possible extensions for this project include:
-
-- Training on larger datasets such as GenImage
-- Ensemble learning using multiple architectures
-- Docker-based deployment
-- Cloud hosting
-- Support for high-resolution image inference
