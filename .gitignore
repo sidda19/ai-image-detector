@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+*.egg-info/
+
+# Data (too large for git)
+data/
+data/raw/
+data/processed/
+
+# Model checkpoints
+outputs/models/
+outputs/models/*.pth
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Auto generated
+ai_image_detector.egg-info/
+*.egg-info/

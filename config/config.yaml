@@ -1,0 +1,30 @@
+# config/config.yaml
+
+data:
+  raw_dir: "/data/raw"
+  processed_dir: "data/processed"
+  image_size: 224          # Standard input size for pretrained models
+  batch_size: 32
+  num_workers: 2           # Parallel data loading threads
+  train_split: 0.8         # 80% train, 20% validation (from train folder)
+
+training:
+  epochs: 20
+  learning_rate: 0.001
+  weight_decay: 0.0001     # L2 regularization
+  early_stopping_patience: 5
+  seed: 42                 # Reproducibility
+
+model:
+  num_classes: 2           # REAL or FAKE
+  dropout_rate: 0.5
+
+paths:
+  model_save_dir: "outputs/models"
+  plots_dir: "outputs/plots"
+  gradcam_dir: "outputs/gradcam"
+
+api:
+  host: "0.0.0.0"
+  port: 5000
+  debug: false
