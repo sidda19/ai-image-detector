@@ -255,6 +255,12 @@ Possible extensions for this project include:
 
 ---
 
-## License
+## Future Improvements
 
-This project is released under the MIT License.
+Possible extensions for this project include:
+
+- Training on larger datasets such as GenImage
+- Ensemble learning using multiple architectures
+- Docker-based deployment
+- Cloud hosting
+- Support for high-resolution image inference
